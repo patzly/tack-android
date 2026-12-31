@@ -172,6 +172,7 @@ class MainFragment : BaseFragment(), View.OnClickListener, MetronomeListener {
       cancel()
     }
 
+    _binding?.circleMain?.setOnDragAnimListener(null)
     _binding = null
     dialogUtilGain?.dismiss()
     dialogUtilSplitScreen?.dismiss()
